@@ -1,0 +1,13 @@
+# Example prompt set (format is formalized in #1)
+brand:
+  name: Example Co
+  aliases: ["ExampleCo", "example.com"]
+  domains: ["example.com"]
+competitors:
+  - name: Rival Inc
+    domains: ["rival.example"]
+prompts:
+  - id: best-tool
+    text: "What are the best tools for small-business invoicing?"
+  - id: compare
+    text: "Compare Example Co and Rival Inc for invoicing."

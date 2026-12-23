@@ -1,0 +1,14 @@
+{
+  "name": "ai-visibility-probe",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Open-source CLI that scores how LLMs mention and cite a brand.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
